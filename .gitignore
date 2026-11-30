@@ -1,0 +1,10 @@
+# The dataset properties workbook is intentionally excluded from publication.
+*.xlsx
+*.xls
+*.xlsm
+
+# Operating-system and editor files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
