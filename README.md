@@ -25,7 +25,7 @@ Each image below is a real sample from the dataset, not a synthetic illustration
 
 | Class | Representative preview |
 | --- | --- |
-| 大黑鲈鱼<br>Large black bass | <img src="previews/01-large-black-bass.jpg" width="520" alt="Large black bass underwater-camera sample"> |
+| 大口黑鲈<br>Largemouth bass | <img src="previews/01-largemouth-bass.jpg" width="520" alt="Largemouth bass underwater-camera sample"> |
 | 金鲳鱼<br>Golden pompano | <img src="previews/02-golden-pompano.jpg" width="520" alt="Golden pompano sonar sample"> |
 | 锦鲤<br>Koi carp | <img src="previews/03-koi-carp.jpg" width="520" alt="Koi carp sonar sample"> |
 | 罗非鱼<br>Tilapia | <img src="previews/04-tilapia.jpg" width="520" alt="Tilapia underwater-camera sample"> |
